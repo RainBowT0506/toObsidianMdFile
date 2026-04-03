@@ -5,8 +5,15 @@ import webbrowser
 from http.server import HTTPServer, BaseHTTPRequestHandler
 
 def process_words(input_string, output_dir):
-    pattern = re.compile(r'^([a-zA-Z\- \']+?)\s*(?:\[.+?\])?\s*(?:[A-Za-z/]*(?:n|v|adj|adv|ph|prep|conj|pron|num|art|vi|vt)[A-Za-z/]*)$')
-    fallback_pattern = re.compile(r'^([a-zA-Z\- ]+?)\s+\[')
+    # 增強版：詞性 (POS) 必須是要獨立且精確匹配，避免誤抓到內文字母
+    pos_tags = r"(?:n|v|adj|adv|ph|prep|conj|pron|num|art|vi|vt|interj|aux|abbr)"
+    pos_regex = rf"{pos_tags}(?:/{pos_tags})*"
+    # 正則： 單字字串 + 空白(及可選音標) + 選定詞性 結尾
+    pattern_str = rf"^([a-zA-Z\- \']+?)(?:\s+\[.+?\])?\s+({pos_regex})$"
+    pattern = re.compile(pattern_str)
+    
+    # 備用正則：只要行開頭是 單字 + 空白 + 音標 '[' 即視為單字開頭
+    fallback_pattern = re.compile(r'^([a-zA-Z\- \']+?)\s+\[')
     
     lines = input_string.split('\n')
     cleaned_lines = []
@@ -19,13 +26,13 @@ def process_words(input_string, output_dir):
     current_word = None
     current_block = []
     count = 0
-    conflict_count = 0
+    conflict_words = []
     
     if not os.path.exists(output_dir):
         os.makedirs(output_dir)
         
     def save_current_block():
-        nonlocal count, conflict_count
+        nonlocal count, conflict_words
         if not current_word or not current_block:
             return
             
@@ -38,12 +45,11 @@ def process_words(input_string, output_dir):
         filepath = os.path.join(output_dir, filename)
         
         if os.path.exists(filepath):
-            conflict_count += 1
-            
-        with open(filepath, 'w', encoding='utf-8') as f:
-            f.write(content)
-            
-        count += 1
+            conflict_words.append(clean_word)
+        else:
+            with open(filepath, 'w', encoding='utf-8') as f:
+                f.write(content)
+            count += 1
 
     for line in cleaned_lines:
         stripped = line.strip()
@@ -72,13 +78,13 @@ def process_words(input_string, output_dir):
                 current_block.append(line)
                 
     save_current_block()
-    return count, conflict_count
+    return count, conflict_words
 
 HTML_PAGE = """<!DOCTYPE html>
 <html lang="zh-TW">
 <head>
 <meta charset="utf-8">
-<title>單字 Markdown 批次拆解工具 (網頁版)</title>
+<title>單字 Markdown 批次拆解工具 (覆寫保護版)</title>
 <style>
 body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; margin: 0; padding: 40px; background-color: #f4f4f9; color: #333; }
 .container { background: white; padding: 30px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); max-width: 900px; margin: 0 auto; }
@@ -92,15 +98,16 @@ input[type=text] { width: 100%; padding: 12px; font-size: 14px; box-sizing: bord
 button { background-color: #4CAF50; color: white; border: none; padding: 15px 32px; font-size: 16px; cursor: pointer; border-radius: 6px; font-weight: bold; width: 100%; transition: background-color 0.2s; }
 button:hover { background-color: #45a049; }
 button:disabled { background-color: #ccc; cursor: not-allowed; }
-#message { margin-top: 20px; font-weight: bold; font-size: 16px; padding: 15px; border-radius: 6px; display: none; }
+#message { margin-top: 20px; font-weight: bold; font-size: 16px; padding: 15px; border-radius: 6px; display: none; white-space: pre-wrap; word-wrap: break-word; line-height: 1.5; }
 .success-msg { background-color: #d4edda; color: #155724; border: 1px solid #c3e6cb; }
 .error-msg { background-color: #f8d7da; color: #721c24; border: 1px solid #f5c6cb; }
+.warning-msg { background-color: #fff3cd; color: #856404; border: 1px solid #ffeeba; }
 </style>
 </head>
 <body>
 <div class="container">
     <h1>📝 單字 Markdown 批次拆解工具</h1>
-    <div class="desc">完全不受環境限制的瀏覽器介面。貼上單字後，點擊下方按鈕即可瞬間儲存！</div>
+    <div class="desc">安全保護機制：現在碰到同名的單字，將會<b>自動「跳過不覆寫」</b>，並明確列出衝突的單字清單給您看。</div>
     
     <div class="input-group">
         <label>📁 儲存位置 (絕對路徑):</label>
@@ -108,7 +115,7 @@ button:disabled { background-color: #ccc; cursor: not-allowed; }
     </div>
     
     <div class="input-group">
-        <label>📄 請在此貼上單字內容 (支援包含 ``` 標記大量貼上):</label>
+        <label>📄 請在此貼上單字內容:</label>
         <textarea id="content" placeholder="thrower [ˋθroɚ] n\n\n投擲者；投手\n\nthrow-er\n\n---\n..."></textarea>
     </div>
     
@@ -144,9 +151,13 @@ function processWords() {
             msgBox.className = 'error-msg';
             msgBox.innerText = "❌ 發生錯誤: " + data.error;
         } else {
-            msgBox.className = 'success-msg';
-            let txt = `✅ 成功！已經為您拆解並存檔了 ${data.count} 個單字。`;
-            if(data.conflicts > 0) txt += `\n⚠️ 其中有 ${data.conflicts} 個單字因為同名而自動覆寫更新。`;
+            let txt = `✅ 成功！這次共產生了 ${data.count} 個新檔案。`;
+            if(data.conflict_words && data.conflict_words.length > 0) {
+                msgBox.className = 'warning-msg';
+                txt += `\n\n⚠️ 【安全保護：已跳過】\n有 ${data.conflict_words.length} 個單字已經存在，為了保護資料，系統已為您跳過（不覆寫）：\n👉 ` + data.conflict_words.join(', ');
+            } else {
+                msgBox.className = 'success-msg';
+            }
             msgBox.innerText = txt;
             document.getElementById('content').value = ''; // 成功後清空繼續貼
         }
@@ -154,7 +165,7 @@ function processWords() {
     .catch(err => {
         msgBox.style.display = 'block';
         msgBox.className = 'error-msg';
-        msgBox.innerText = "❌ 發生連線錯誤或伺服器已關閉！此視窗無法再使用。";
+        msgBox.innerText = "❌ 發生連線錯誤！(可能是伺服器重啟過，請重新整理網頁)";
         console.error(err);
     })
     .finally(() => {
@@ -168,7 +179,6 @@ function processWords() {
 """
 
 class RequestHandler(BaseHTTPRequestHandler):
-    # 關閉預設的 HTTP logging 避免終端機洗版
     def log_message(self, format, *args):
         return
 
@@ -192,8 +202,8 @@ class RequestHandler(BaseHTTPRequestHandler):
                 content = data.get('content', '')
                 output_dir = data.get('output_dir', '')
                 
-                count, conflicts = process_words(content, output_dir)
-                res = {'count': count, 'conflicts': conflicts}
+                count, conflict_words = process_words(content, output_dir)
+                res = {'count': count, 'conflict_words': conflict_words}
             except Exception as e:
                 res = {'error': str(e)}
                 
@@ -203,16 +213,11 @@ class RequestHandler(BaseHTTPRequestHandler):
             self.wfile.write(json.dumps(res).encode('utf-8'))
 
 if __name__ == '__main__':
-    port = 8765  # 使用冷門一點的 port 避免佔用
+    port = 8765
     server = HTTPServer(('localhost', port), RequestHandler)
-    url = f"http://localhost:{port}"
     print("=" * 60)
-    print("🌍 網頁版單字拆解工具已經啟動！")
-    print(f"請開啟瀏覽器輸入網址： {url}")
+    print(f"🌍 網頁版單字拆解工具已經重新啟動 (已修正精確匹配漏洞)！")
     print("=" * 60)
-    
-    # 自動用預設瀏覽器打開
-    webbrowser.open(url)
     
     try:
         server.serve_forever()
