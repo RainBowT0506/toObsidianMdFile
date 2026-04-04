@@ -5,6 +5,9 @@ import webbrowser
 from http.server import HTTPServer, BaseHTTPRequestHandler
 
 def process_words(input_string, output_dir):
+    # 統一換行符號為 \n
+    input_string = input_string.replace('\r\n', '\n').replace('\r', '\n')
+    
     # 增強版：詞性 (POS) 必須是要獨立且精確匹配，避免誤抓到內文字母
     pos_tags = r"(?:n|v|adj|adv|ph|prep|conj|pron|num|art|vi|vt|interj|aux|abbr)"
     pos_regex = rf"{pos_tags}(?:/{pos_tags})*"
@@ -19,7 +22,9 @@ def process_words(input_string, output_dir):
     cleaned_lines = []
     # 支援直接貼上包含 Markdown ``` 代碼區塊的寫法，自動過濾掉雜訊
     for line in lines:
-        if line.strip().startswith('```'):
+        s = line.strip()
+        # 跳過任何 ``` 開頭的行
+        if s.startswith('```'):
             continue
         cleaned_lines.append(line)
         
@@ -36,10 +41,15 @@ def process_words(input_string, output_dir):
         if not current_word or not current_block:
             return
             
-        while current_block and current_block[-1].strip() == "":
-            current_block.pop()
+        # 移除所有內部的空行，改為統整後再強制間隔
+        cleaned_block = [line.strip() for line in current_block if line.strip()]
+        
+        if not cleaned_block:
+            return
             
-        content = '\n'.join(current_block) + '\n'
+        # 每兩行之間強制插入且僅插入一個空行 (\n\n)
+        content = '\n\n'.join(cleaned_block) + '\n'
+        
         clean_word = current_word.strip().lower()
         filename = f"{clean_word}.md"
         filepath = os.path.join(output_dir, filename)
@@ -51,33 +61,68 @@ def process_words(input_string, output_dir):
                 f.write(content)
             count += 1
 
-    for line in cleaned_lines:
+    after_delimiter = True  # 代表一開始(檔案開頭)視同剛經過分隔線
+    print(f"\n[伺服器日誌] 開始處理字串，總行數: {len(cleaned_lines)}")
+    
+    for idx, line in enumerate(cleaned_lines):
         stripped = line.strip()
-        if not stripped and current_word is None:
-            continue
-            
-        match = pattern.match(stripped)
-        fallback_match = fallback_pattern.match(stripped)
+        
+        # 標記當前行是否為分隔線
+        is_delim_line = bool(re.match(r'^\s*[-_*]{3,}\s*$', stripped))
         
         is_header = False
         captured_word = ""
-        
-        if match:
-            is_header = True
-            captured_word = match.group(1)
-        elif fallback_match:
-            is_header = True
-            captured_word = fallback_match.group(1)
+
+        # 只有在非空行時才進行標題偵測
+        if stripped:
+            match = pattern.match(stripped)
+            fallback_match = fallback_pattern.match(stripped)
+            
+            if match:
+                is_header = True
+                captured_word = match.group(1)
+            elif fallback_match:
+                is_header = True
+                captured_word = fallback_match.group(1)
+            elif re.match(r'^[a-zA-Z][a-zA-Z\- \']*$', stripped) and len(stripped) <= 40:
+                # 檢查下一行有無中文
+                for next_line in cleaned_lines[idx+1:]:
+                    ns = next_line.strip()
+                    if ns:
+                        if re.search(r'[\u4e00-\u9fa5]', ns):
+                            is_header = True
+                            captured_word = stripped
+                        break
+            elif after_delimiter and not is_delim_line:
+                # 結構性備用方案
+                clean_hl = re.sub(r'^[\#\*\-\s]+|[\*\:\s]+$', '', stripped)
+                if clean_hl not in ["字首（prefix）", "字根（root）", "字尾（suffix）", "相關詞", "同義詞", "反義詞", "同源詞"]:
+                    if re.match(r'^[a-zA-Z][a-zA-Z\- \']*$', stripped):
+                        is_header = True
+                        captured_word = stripped
             
         if is_header:
             save_current_block()
+            # 檔名清理
+            clean_name = re.match(r'^([a-zA-Z\- \']+)', captured_word)
+            if clean_name:
+                captured_word = clean_name.group(1).strip()
+            
+            print(f"  -> 偵測到單字: {captured_word}")
             current_word = captured_word
             current_block = [line]
         else:
-            if current_word is not None:
+            if current_word is not None and stripped:
+                # 僅將非空行且非標題的行加入 block，留待存檔時格式化
                 current_block.append(line)
+        
+        # 更新 delimiter 狀態（僅針對非空行）
+        if stripped:
+            after_delimiter = is_delim_line
                 
     save_current_block()
+    conflict_words = list(set(conflict_words))
+    print(f"[伺服器日誌] 處理完畢。共產生 {count} 檔，衝突 {len(conflict_words)} 檔。\n")
     return count, conflict_words
 
 HTML_PAGE = """<!DOCTYPE html>

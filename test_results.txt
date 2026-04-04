@@ -1,0 +1,81 @@
+bald head.md
+balding.md
+balm.md
+bangs.md
+barber.md
+beautician.md
+beauty salon.md
+beauty sleep.md
+blush brush.md
+blusher.md
+bob.md
+body lotion.md
+brow pencil.md
+brow powder.md
+brow template.md
+cleaning cotton.md
+cleanser.md
+cleansing cream.md
+cold cream.md
+cologne.md
+colorant.md
+coloration.md
+colorist.md
+concealer.md
+cosmetic brush.md
+cosmetics.md
+cotton pads.md
+crew cut.md
+cropped hair.md
+curl.md
+curler.md
+curly hair.md
+dye.md
+electric shaver.md
+emulsion.md
+eyebrow pencil.md
+eyeliner.md
+eyeshadow brush.md
+face brush.md
+face cream.md
+facial scrub.md
+haircut.md
+hairdresser.md
+hairless.md
+hairpiece.md
+hairstyle.md
+hand lotion.md
+layered hair.md
+lip balm.md
+lip brush.md
+lip gloss.md
+lip liner.md
+lip stain.md
+manicure.md
+manicurist.md
+mascara.md
+moisturizer.md
+moisturizing cream.md
+nail file.md
+oil-absorbing sheets.md
+pencil sharpener.md
+perfumed.md
+perfumery.md
+permed hair.md
+plait.md
+ponytail.md
+powder puff.md
+powder room.md
+powdered.md
+powdery.md
+q-tips.md
+rouge.md
+shadow applicator.md
+sponge puffs.md
+stylist.md
+sunblock.md
+sunburn.md
+sunburned.md
+suntan lotion.md
+toiletry.md
+wig.md
