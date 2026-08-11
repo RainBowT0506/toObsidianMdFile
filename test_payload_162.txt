@@ -1,0 +1,1776 @@
+geometric adj
+幾何（學）的
+geo-metr-ic
+---
+字首（prefix）
+geo-（地、幾何）
+---
+字根（root）
+metr（測量）
+---
+字尾（suffix）
+-ic（形容詞字尾）
+---
+geometrical adj
+幾何學的；幾何的
+geo-metr-ic-al
+---
+字首（prefix）
+geo-（地、幾何）
+---
+字根（root）
+metr（測量）
+---
+字尾（suffix）
+-ical / -al（形容詞字尾）
+---
+geometrician n
+幾何學家
+geo-metr-ic-ian
+---
+字首（prefix）
+geo-（地、幾何）
+---
+字根（root）
+metr（測量）
+---
+字尾（suffix）
+-ician（專家、從事者）
+---
+golden section n
+黃金分割
+gold-en sect-ion
+---
+字根（root）
+gold（金）
+sect（切）
+---
+字尾（suffix）
+-en（形容詞字尾）
+-ion（名詞字尾）
+---
+dividers n
+分線規；兩腳規
+divid-er-s
+---
+字根（root）
+divide（分）
+---
+字尾（suffix）
+-er（工具）
+-s（複數）
+---
+calliper n
+圓規；紙的厚度
+callip-er
+---
+字根（root）
+callip（夾量、測量）
+---
+字尾（suffix）
+-er（工具）
+---
+protractor n
+量角器；分度器
+pro-tract-or
+---
+字首（prefix）
+pro-（向前）
+---
+字根（root）
+tract（拉、引）
+---
+字尾（suffix）
+-or（工具）
+---
+axiomatic adj
+公理的；不需要證明的
+axiom-at-ic
+---
+字根（root）
+axiom（公理）
+---
+字尾（suffix）
+-atic / -ic（形容詞字尾）
+---
+axiomatically adv
+照公理；自明地
+axiom-at-ic-al-ly
+---
+字根（root）
+axiom（公理）
+---
+字尾（suffix）
+-atically / -ally（副詞字尾）
+---
+theorem n
+定理
+theor-em
+---
+字根（root）
+theor（看、推論）
+---
+字尾（suffix）
+-em（名詞字尾）
+---
+ratiocination n
+推論
+rati-ocin-at-ion
+---
+字根（root）
+rati（理性、計算）
+ocin（思考、推理）
+---
+字尾（suffix）
+-ation（名詞字尾）
+---
+conjugation [͵kɑndʒəˋgeʃən] n
+結合；共軛
+con-jug-at-ion
+---
+字首（prefix）
+con-（共同、一起）
+---
+字根（root）
+jug（連接、結合）
+---
+字尾（suffix）
+-ation（名詞字尾）
+---
+conjugate angles n
+共軛角
+con-jug-ate angle-s
+---
+字首（prefix）
+con-（共同、一起）
+---
+字根（root）
+jug（連接、結合）
+angle（角）
+---
+字尾（suffix）
+-ate（形容詞字尾）
+-s（複數）
+---
+conjugate point n
+共軛點
+con-jug-ate point
+---
+字首（prefix）
+con-（共同、一起）
+---
+字根（root）
+jug（連接、結合）
+point（點）
+---
+字尾（suffix）
+-ate（形容詞字尾）
+---
+equilateral triangle n
+等邊三角形
+equi-later-al tri-angle
+---
+字首（prefix）
+equi-（相等）
+---
+字根（root）
+later（邊）
+tri（三）
+angle（角）
+---
+字尾（suffix）
+-al（形容詞字尾）
+---
+isosceles triangle n
+等腰三角形
+iso-sceles tri-angle
+---
+字首（prefix）
+iso-（相等）
+---
+字根（root）
+sceles（腿、邊）
+tri（三）
+angle（角）
+---
+right triangle n
+直角三角形
+right tri-angle
+---
+字根（root）
+right（直角的）
+tri（三）
+angle（角）
+---
+hypotenuse [haɪˋpɑtṇ͵jus] n
+（直角三角形的）斜邊
+hypo-ten-use
+---
+字首（prefix）
+hypo-（在下）
+---
+字根（root）
+ten / tain（伸展）
+---
+conical adj
+圓錐形（體）的
+cone-ic-al
+---
+字根（root）
+cone（圓錐）
+---
+字尾（suffix）
+-ical / -al（形容詞字尾）
+---
+hollow adj
+空心的
+hollow
+---
+字根（root）
+hollow（空的）
+---
+solid adj / n
+實心的；固體；固體
+sol-id
+---
+字根（root）
+sol（整體、堅固）
+---
+字尾（suffix）
+-id（形容詞／名詞字尾）
+---
+quadrilateral adj
+四邊形的
+quadri-later-al
+---
+字首（prefix）
+quadri-（四）
+---
+字根（root）
+later（邊）
+---
+字尾（suffix）
+-al（形容詞字尾）
+---
+opposite angle n
+對角
+op-posit-e angle
+---
+字首（prefix）
+op-（相對、對向）
+---
+字根（root）
+posit（放）
+angle（角）
+---
+字尾（suffix）
+-e（形容詞字尾）
+---
+adjacent angle n
+鄰角
+ad-jac-ent angle
+---
+字首（prefix）
+ad-（向、靠近）
+---
+字根（root）
+jac（躺、位於）
+---
+字尾（suffix）
+-ent（形容詞字尾）
+---
+whole number n
+整數
+whole number
+---
+字根（root）
+whole（完整）
+number（數）
+---
+ordinal [ˋɔrdən!] adj
+序數詞
+ordin-al
+---
+字根（root）
+ordin（順序）
+---
+字尾（suffix）
+-al（形容詞字尾）
+---
+natural number n
+自然數
+natur-al number
+---
+字根（root）
+natur（自然）
+number（數）
+---
+字尾（suffix）
+-al（形容詞字尾）
+---
+negative [ˋnɛgətɪv] n
+負數
+neg-at-ive
+---
+字根（root）
+neg（否定）
+---
+字尾（suffix）
+-ative / -ive（形容詞／名詞字尾）
+---
+positive [ˋpɑzətɪv] n
+正數
+posit-ive
+---
+字根（root）
+posit（放置、肯定）
+---
+字尾（suffix）
+-ive（形容詞／名詞字尾）
+---
+curved [kɝvd] adj
+彎曲的
+curve-d
+---
+字根（root）
+curve（彎曲）
+---
+字尾（suffix）
+-d / -ed（形容詞字尾）
+---
+curvy [ˋkɝvɪ] adj
+有曲線的
+curv-y
+---
+字根（root）
+curve / curv（曲線）
+---
+字尾（suffix）
+-y（形容詞字尾）
+---
+parabola [pəˋræbələ] n
+拋物線
+para-bol-a
+---
+字首（prefix）
+para-（旁邊、偏離）
+---
+字根（root）
+bol（投擲）
+---
+字尾（suffix）
+-a（名詞字尾）
+---
+vertex [ˋvɝtɛks] n
+頂點
+vert-ex
+---
+字根（root）
+vert（轉、頂點）
+---
+字尾（suffix）
+-ex（名詞字尾）
+---
+approximate adj / v
+大概的；接近；近似
+ap-proxim-ate
+---
+字首（prefix）
+ap-（向、接近）
+---
+字根（root）
+proxim（最近）
+---
+字尾（suffix）
+-ate（形容詞／動詞字尾）
+---
+approximately adv
+大約；近似地
+ap-proxim-ate-ly
+---
+字首（prefix）
+ap-（向、接近）
+---
+字根（root）
+proxim（最近）
+---
+字尾（suffix）
+-ately / -ly（副詞字尾）
+---
+superficial [͵supɚˋfɪʃəl] adj
+表面的
+super-fici-al
+---
+字首（prefix）
+super-（在上）
+---
+字根（root）
+fici（面、做成）
+---
+字尾（suffix）
+-al（形容詞字尾）
+---
+superficies [͵supɚˋfɪʃiz] n
+表面；面積
+super-fici-es
+---
+字首（prefix）
+super-（在上）
+---
+字根（root）
+fici（面、做成）
+---
+字尾（suffix）
+-es（名詞字尾）
+---
+surface [ˋsɝfɪs] n
+表面
+sur-face
+---
+字根（root）
+sur（上）
+face（面）
+---
+tangency [ˋtændʒənsɪ] n
+相切
+tang-ent-cy
+---
+字根（root）
+tang（接觸）
+---
+字尾（suffix）
+-ent（形容詞字尾）
+-cy（名詞字尾）
+---
+tangential [tænˋdʒɛnʃəl] adj
+相切的
+tang-ent-ial
+---
+字根（root）
+tang（接觸）
+---
+字尾（suffix）
+-ent（形容詞字尾）
+-ial（形容詞字尾）
+---
+functional [ˋfʌŋkʃən!] adj
+函數的
+funct-ion-al
+---
+字根（root）
+funct（執行、功能）
+---
+字尾（suffix）
+-ional / -al（形容詞字尾）
+---
+coefficient [͵koɪˋfɪʃənt] n
+係數
+co-ef-fici-ent
+---
+字首（prefix）
+co-（共同）
+---
+字根（root）
+fici（做、成為）
+---
+字尾（suffix）
+-ent（名詞字尾）
+---
+variable [ˋvɛrɪəb!̩] n
+變數
+vari-able
+---
+字根（root）
+vari（變化）
+---
+字尾（suffix）
+-able（可…的；名詞用）
+---
+invariable [ɪnˋvɛrɪəb!̩] n
+常數
+in-vari-able
+---
+字首（prefix）
+in-（不）
+---
+字根（root）
+vari（變化）
+---
+字尾（suffix）
+-able（形容詞／名詞字尾）
+---
+congruence [ˋkɑŋgrʊəns] n
+全等；統一
+con-gru-ence
+---
+字首（prefix）
+con-（共同）
+---
+字根（root）
+gru（符合、一致）
+---
+字尾（suffix）
+-ence（名詞字尾）
+---
+congruity [kənˋgruətɪ] n
+一致；適合；全等
+con-gru-ity
+---
+字首（prefix）
+con-（共同）
+---
+字根（root）
+gru（符合、一致）
+---
+字尾（suffix）
+-ity（名詞字尾）
+---
+congruous adj
+一致的；全等的
+con-gru-ous
+---
+字首（prefix）
+con-（共同）
+---
+字根（root）
+gru（符合、一致）
+---
+字尾（suffix）
+-ous（形容詞字尾）
+---
+rectangle [ˋrɛkˌtæŋgəl] n
+長方形
+rect-angle
+---
+字根（root）
+rect（直）
+angle（角）
+---
+parallelogram [͵pærəˋlɛlə͵græm] n
+平行四邊形
+para-llel-o-gram
+---
+字首（prefix）
+para-（並列、旁邊）
+---
+字根（root）
+allel（彼此）
+gram（圖形、線條）
+---
+rhombus [ˋrɑmbəs] n
+菱形
+rhomb-us
+---
+字根（root）
+rhomb（菱形、旋轉）
+---
+字尾（suffix）
+-us（名詞字尾）
+---
+trapezoid [ˋtræpɪ͵zɔɪd] n
+梯形
+trapez-oid
+---
+字根目標（root）
+trapez（桌、梯形）
+---
+字尾（suffix）
+-oid（像…的）
+---
+square root n
+平方根
+square root
+---
+字根（root）
+square（平方）
+root（根）
+---
+cube root n
+立方根
+cube root
+---
+字根（root）
+cube（立方）
+root（根）
+---
+rooting n
+求根；開平方
+root-ing
+---
+字根（root）
+root（根）
+---
+字尾（suffix）
+-ing（名詞字尾）
+---
+double figures n
+兩位數
+double figure-s
+---
+字根（root）
+double（雙）
+figure（數字）
+---
+字尾（suffix）
+-s（複數）
+---
+double-digit adj
+兩位數的
+double-digit
+---
+字根（root）
+double（雙）
+digit（數字）
+---
+reduplicate v
+加倍；重複
+re-duplic-ate
+---
+字首（prefix）
+re-（再）
+---
+字根（root）
+duplic（雙、重複）
+---
+字尾（suffix）
+-ate（動詞字尾）
+---
+mathematician n
+數學家
+math-emat-ic-ian
+---
+字根（root）
+math / mathe（學習、知識）
+---
+字尾（suffix）
+-ician（專家、從事者）
+---
+mathematical adj
+數學的；精確的
+math-emat-ic-al
+---
+字根（root）
+math / mathe（學習、知識）
+---
+字尾（suffix）
+-ical / -al（形容詞字尾）
+---
+mathematically adv
+數學上地
+math-emat-ic-al-ly
+---
+字根（root）
+math / mathe（學習、知識）
+---
+字尾（suffix）
+-ically / -ally（副詞字尾）
+---
+arc [ɑrk] n
+弧
+arc
+---
+字根（root）
+arc（弓、弧）
+---
+concentric [kənˋsɛntrɪk] adj
+（圓）同心的
+con-centr-ic
+---
+字首（prefix）
+con-（共同）
+---
+字根（root）
+centr（中心）
+---
+字尾（suffix）
+-ic（形容詞字尾）
+---
+camber [ˋkæmbɚ] n
+弧形
+camb-er
+---
+字根（root）
+camb（彎曲）
+---
+字尾（suffix）
+-er（名詞字尾）
+---
+cambered [ˋkæmbɚd] adj
+弧形的
+camb-er-ed
+---
+字根（root）
+camb（彎曲）
+---
+字尾（suffix）
+-er（名詞字尾）
+-ed（形容詞字尾）
+---
+midpoint n
+中點
+mid-point
+---
+字根（root）
+mid（中間）
+point（點）
+---
+endpoint n
+端點；終點
+end-point
+---
+字根（root）
+end（終端）
+point（點）
+---
+oblique [əˋblik] adj
+（線）斜的；傾斜的
+ob-lique
+---
+字首（prefix）
+ob-（向前、對著）
+---
+字根（root）
+lique（斜、偏）
+---
+addition n
+加法
+ad-dit-ion
+---
+字首（prefix）
+ad-（向、加上）
+---
+字根（root）
+dit（給予、放）
+---
+字尾（suffix）
+-ion（名詞字尾）
+---
+additive adj
+加法的
+add-it-ive
+---
+字根（root）
+add（加）
+it / dit（給予）
+---
+字尾（suffix）
+-ive（形容詞字尾）
+---
+plus n / v
+加
+plus
+---
+字根（root）
+plus（加）
+---
+plus sign n
+加號
+plus sign
+---
+字根（root）
+plus（加）
+sign（記號）
+---
+equation [ɪˋkweʒən] n
+相等；均衡；方程式
+equ-at-ion
+---
+字首（prefix）
+equ-（相等）
+---
+字根（root）
+equ（相等）
+---
+字尾（suffix）
+-ation / -ion（名詞字尾）
+---
+equality [ɪˋkwɑlətɪ] n
+同等；平等
+equal-ity
+---
+字根（root）
+equal（相等）
+---
+字尾（suffix）
+-ity（名詞字尾）
+---
+equally [ˋikwəlɪ] adv
+相等地；同樣地
+equal-ly
+---
+字根目標（root）
+equal（相等）
+---
+字尾（suffix）
+-ly（副詞字尾）
+---
+equivalent [ɪˋkwɪvələnt] adj / n
+等價的；相等的；相等物
+equi-val-ent
+---
+字首（prefix）
+equi-（相等）
+---
+字根（root）
+val（力量、價值）
+---
+字尾（suffix）
+-ent（形容詞／名詞字尾）
+---
+fractional adj
+分數的；小數的
+fract-ion-al
+---
+字根目標（root）
+fract（打破、分開）
+---
+字尾（suffix）
+-ional / -al（形容詞字尾）
+---
+vulgar fraction / simple fraction n
+普通分數
+vulg-ar fract-ion / simple fract-ion
+---
+字根（root）
+vulg（普通、大眾）
+fract（分）
+simple（單純）
+---
+字尾（suffix）
+-ar（形容詞字尾）
+-ion（名詞字尾）
+---
+numerator n
+分子
+numer-at-or
+---
+字根（root）
+numer（數）
+---
+字尾（suffix）
+-ator / -or（名詞字尾）
+---
+denominator n
+分母
+de-nomin-at-or
+---
+字首（prefix）
+de-（分開、向下）
+---
+字根（root）
+nomin（命名）
+---
+字尾（suffix）
+-ator / -or（名詞字尾）
+---
+cube [kjub] n
+立方體
+cube
+---
+字根（root）
+cube（立方體）
+---
+cuboid [ˋkjubɔɪd] n
+長方體
+cub-oid
+---
+字根（root）
+cub / cube（立方體）
+---
+字尾（suffix）
+-oid（像…的）
+---
+cylinder [ˋsɪlɪndɚ] n
+圓柱體
+cylind-er
+---
+字根（root）
+cylind（圓柱）
+---
+字尾（suffix）
+-er（名詞字尾）
+---
+cone [kon] n
+圓錐體
+cone
+---
+字根（root）
+cone（圓錐）
+---
+sphere [sfɪr] n
+球體
+sphere
+---
+字根（root）
+sphere（球體）
+---
+subtraction n
+減法；減去；扣除
+sub-tract-ion
+---
+字首（prefix）
+sub-（在下、減去）
+---
+字根（root）
+tract（拉）
+---
+字尾（suffix）
+-ion（名詞字尾）
+---
+minus n / v
+減；減去
+minus
+---
+字根（root）
+minus（減）
+---
+minus sign n
+減號
+minus sign
+---
+字根（root）
+minus（減）
+sign（記號）
+---
+mental arithmetic n
+心算
+ment-al arithmet-ic
+---
+字根（root）
+ment（心智）
+arithmet（數、計算）
+---
+字尾（suffix）
+-al（形容詞字尾）
+-ic（名詞／形容詞字尾）
+---
+arithmetical adj
+算術的；數學上的
+arithmet-ic-al
+---
+字根（root）
+arithmet（數、計算）
+---
+字尾（suffix）
+-ical / -al（形容詞字尾）
+---
+arithmetically adv
+數學上地
+arithmet-ic-al-ly
+---
+字根（root）
+arithmet（數、計算）
+---
+字尾（suffix）
+-ically / -ally（副詞字尾）
+---
+intersect v
+相交；交叉
+inter-sect
+---
+字首（prefix）
+inter-（在…之間）
+---
+字根（root）
+sect（切）
+---
+intersection n
+交叉；相交
+inter-sect-ion
+---
+字首（prefix）
+inter-（在…之間）
+---
+字根（root）
+sect（切）
+---
+字尾（suffix）
+-ion（名詞字尾）
+---
+symmetrical adj
+對稱的
+sym-metr-ic-al
+---
+字首（prefix）
+sym-（共同、一起）
+---
+字根（root）
+metr（測量）
+---
+字尾（suffix）
+-ical / -al（形容詞字尾）
+---
+symmetrically adv
+對稱地
+sym-metr-ic-al-ly
+---
+字首（prefix）
+sym-（共同、一起）
+---
+字根（root）
+metr（測量）
+---
+字尾（suffix）
+-ically / -ally（副詞字尾）
+---
+axis of symmetry n
+對稱軸
+axis of sym-metr-y
+---
+字根（root）
+axis（軸）
+metr（測量）
+---
+字尾（suffix）
+-y（名詞字尾）
+---
+percentage [pɚˋsɛntɪdʒ] n
+百分率；百分比
+per-cent-age
+---
+字首（prefix）
+per-（每）
+---
+字根（root）
+cent（百）
+---
+字尾（suffix）
+-age（名詞字尾）
+---
+percentile n
+百分位數
+per-cent-ile
+---
+字首（prefix）
+per-（每）
+---
+字根（root）
+cent（百）
+---
+字尾（suffix）
+-ile（名詞字尾）
+---
+percent sign n
+百分比符號
+per-cent sign
+---
+字首（prefix）
+per-（每）
+---
+字根（root）
+cent（百）
+sign（記號）
+---
+asymmetry n
+不對稱；不勻稱
+a-sym-metr-y
+---
+字首（prefix）
+a-（不、無）
+sym-（共同、一起）
+---
+字根（root）
+metr（測量）
+---
+字尾（suffix）
+-y（名詞字尾）
+---
+asymmetrical adj
+不對稱的
+a-sym-metr-ic-al
+---
+字首（prefix）
+a-（不、無）
+sym-（共同、一起）
+---
+字根（root）
+metr（測量）
+---
+字尾（suffix）
+-ical / -al（形容詞字尾）
+---
+asymmetrically adv
+不對稱地
+a-sym-metr-ic-al-ly
+---
+字首（prefix）
+a-（不、無）
+sym-（共同、一起）
+---
+字根（root）
+metr（測量）
+---
+字尾（suffix）
+-ically / -ally（副詞字尾）
+---
+derivative n
+導數
+de-riv-at-ive
+---
+字首（prefix）
+de-（向下、離開）
+---
+字根（root）
+riv（溪流、引申為導出）
+---
+字尾（suffix）
+-ative / -ive（名詞字尾）
+---
+remainder n
+餘數
+re-main-der
+---
+字首（prefix）
+re-（留下）
+---
+字根（root）
+main（停留、留下）
+---
+字尾（suffix）
+-er（名詞字尾）
+---
+difference n
+差
+dif-fer-ence
+---
+字首（prefix）
+dif-（分開、不同）
+---
+字根（root）
+fer（帶來、攜帶）
+---
+字尾（suffix）
+-ence（名詞字尾）
+---
+value n
+值
+valu-e
+---
+字根（root）
+valu（價值）
+---
+字尾（suffix）
+-e（名詞字尾）
+---
+vertical axis n
+縱軸
+vert-ic-al axis
+---
+字根（root）
+vert（轉、直立）
+axis（軸）
+---
+字尾（suffix）
+-ical / -al（形容詞字尾）
+---
+horizontal axis n
+橫軸
+horizont-al axis
+---
+字根（root）
+horizont（地平線）
+axis（軸）
+---
+字尾（suffix）
+-al（形容詞字尾）
+---
+quadrant [ˋkwɑdrənt] n
+象限；四分之一圓周
+quadr-ant
+---
+字根（root）
+quadr（四）
+---
+字尾（suffix）
+-ant（名詞字尾）
+---
+cosine n
+餘弦
+co-sine
+---
+字首（prefix）
+co-（補、餘）
+---
+字根（root）
+sine（正弦）
+---
+sinusoid n
+正弦曲線
+sinus-oid
+---
+字根（root）
+sinus（彎曲、正弦）
+---
+字尾（suffix）
+-oid（像…的）
+---
+tangent n
+正切
+tang-ent
+---
+字根（root）
+tang（接觸）
+---
+字尾（suffix）
+-ent（名詞字尾）
+---
+cotangent n
+餘切
+co-tang-ent
+---
+字首（prefix）
+co-（補、餘）
+---
+字根（root）
+tang（接觸）
+---
+字尾（suffix）
+-ent（名詞字尾）
+---
+decimal point n
+小數點
+decim-al point
+---
+字根（root）
+decim（十）
+point（點）
+---
+字尾（suffix）
+-al（形容詞字尾）
+---
+finite decimal n
+有限小數
+fin-ite decim-al
+---
+字根（root）
+fin（結束、界限）
+decim（十）
+---
+字尾（suffix）
+-ite（形容詞字尾）
+-al（形容詞字尾）
+---
+recurring decimal n
+循環小數
+re-curr-ing decim-al
+---
+字首（prefix）
+re-（再、反覆）
+---
+字根（root）
+curr（跑、發生）
+decim（十）
+---
+字尾（suffix）
+-ing（形容詞字尾）
+-al（形容詞字尾）
+---
+divisible adj
+可分的；可除盡的
+divis-ible
+---
+字根（root）
+divis（分）
+---
+字尾（suffix）
+-ible（可…的）
+---
+indivisible adj
+除不盡的；不可分割的
+in-divis-ible
+---
+字首（prefix）
+in-（不）
+---
+字根（root）
+divis（分）
+---
+字尾（suffix）
+-ible（可…的）
+---
+division n
+除法；分割；裂
+divis-ion
+---
+字根（root）
+divis（分）
+---
+字尾（suffix）
+-ion（名詞字尾）
+---
+division sign n
+除號
+divis-ion sign
+---
+字根（root）
+divis（分）
+sign（記號）
+---
+字尾（suffix）
+-ion（名詞字尾）
+---
+multiplication n
+乘；相乘
+multi-plic-at-ion
+---
+字首（prefix）
+multi-（多）
+---
+字根（root）
+plic（折、重疊）
+---
+字尾（suffix）
+-ation（名詞字尾）
+---
+multiplication table n
+乘法表
+multi-plic-at-ion table
+---
+字首（prefix）
+multi-（多）
+---
+字根（root）
+plic（折、重疊）
+table（表）
+---
+字尾（suffix）
+-ation（名詞字尾）
+---
+multiple n
+倍數
+multi-ple
+---
+字首（prefix）
+multi-（多）
+---
+字根（root）
+plic / pli（折、重疊）
+---
+multiplication sign n
+乘號
+multi-plic-at-ion sign
+---
+字首（prefix）
+multi-（多）
+---
+字根（root）
+plic（折、重疊）
+sign（記號）
+---
+字尾（suffix）
+-ation（名詞字尾）
+---
+extendable adj
+可延長的
+ex-tend-able
+---
+字首（prefix）
+ex-（向外）
+---
+字根（root）
+tend（伸展）
+---
+字尾（suffix）
+-able（可…的）
+---
+extended adj
+延長了的
+ex-tend-ed
+---
+字首（prefix）
+ex-（向外）
+---
+字根（root）
+tend（伸展）
+---
+字尾（suffix）
+-ed（形容詞字尾）
+---
+extension n
+延伸
+ex-tens-ion
+---
+字首（prefix）
+ex-（向外）
+---
+字根（root）
+tens（伸展）
+---
+字尾（suffix）
+-ion（名詞字尾）
+---
+extension lead n
+接線
+ex-tens-ion lead
+---
+字首（prefix）
+ex-（向外）
+---
+字根（root）
+tens（伸展）
+lead（導線）
+---
+字尾（suffix）
+-ion（名詞字尾）
+---
+acute angle n
+銳角
+acute angle
+---
+字根（root）
+acute（尖銳）
+angle（角）
+---
+obtuse angle n
+鈍角
+ob-tuse angle
+---
+字首（prefix）
+ob-（對著、向前）
+---
+字根（root）
+tuse（鈍、敲擊）
+angle（角）
+---
+supplementary angle n
+補角
+sup-ple-ment-ary angle
+---
+字首（prefix）
+sup-（在下、補充）
+---
+字根（root）
+plement（填滿、補足）
+angle（角）
+---
+字尾（suffix）
+-ary（形容詞字尾）
+---
+complementary angle n
+餘角
+com-ple-ment-ary angle
+---
+字首（prefix）
+com-（完全、共同）
+---
+字根（root）
+plement（填滿、補足）
+angle（角）
+---
+字尾（suffix）
+-ary（形容詞字尾）
+---
+goniometer n
+角度計；測角器
+gonio-meter
+---
+字根（root）
+gonio（角）
+meter（測量器）
+---
+calculation [͵kælkjəˋleʃən] n
+計算；考慮；預料
+calcul-at-ion
+---
+字根（root）
+calcul（小石子、計算）
+---
+字尾（suffix）
+-ation（名詞字尾）
+---
+calculable [ˋkælkjələb!̩] adj
+可計算的；可信賴的；可靠的
+calcul-able
+---
+字根（root）
+calcul（計算）
+---
+字尾（suffix）
+-able（可…的）
+---
+calculator [ˋkælkjə͵letɚ] n
+計算器
+calcul-at-or
+---
+字根（root）
+calcul（計算）
+---
+字尾（suffix）
+-ator / -or（工具）
+---
+calculus [ˋkælkjələs] n
+微積分
+calcul-us
+---
+字根（root）
+calcul（小石子、計算）
+---
+字尾（suffix）
+-us（名詞字尾）
+---
+radius [ˋredɪəs] n
+半徑
+radi-us
+---
+字根（root）
+radi（光線、輻射、半徑）
+---
+字尾（suffix）
+-us（名詞字尾）
+---
+diameter [daɪˋæmətɚ] n
+直徑
+dia-meter
+---
+字首（prefix）
+dia-（穿過）
+---
+字根（root）
+meter（測量）
+---
+center n
+圓心
+cent-er
+---
+字根（root）
+cent（中心）
+---
+字尾（suffix）
+-er（名詞字尾）
+---
+chord [kɔrd] n
+弦
+chord
+---
+字根（root）
+chord（弦）
+---
+circumference [sɚˋkʌmfərəns] n
+圓周長
+circum-fer-ence
+---
+字首（prefix）
+circum-（環繞）
+---
+字根（root）
+fer（帶、承載）
+---
+字尾（suffix）
+-ence（名詞字尾）
+---
+side [saɪd] n
+邊長
+side
+---
+字根（root）
+side（邊）
+---
+line segment n
+線段
+line segment
+---
+字根（root）
+line（線）
+segment（段）
+---
+beeline n
+直線
+be-line
+---
+字根（root）
+bee（蜜蜂）
+line（線）
+---
+rectilinear adj
+直線的；筆直的
+recti-line-ar
+---
+字根（root）
+recti（直）
+line（線）
+---
+字尾（suffix）
+-ar（形容詞字尾）
+---
+linear adj
+直線的；線狀的
+line-ar
+---
+字根（root）
+line（線）
+---
+字尾（suffix）
+-ar（形容詞字尾）
+---
+ray n
+射線；放射性線條
+ray
+---
+字根（root）
+ray（光線、射線）
+---
+algebraic adj
+代數的；代數學的
+algebr-a-ic
+---
+字根（root）
+algebr（代數）
+---
+字尾（suffix）
+-ic（形容詞字尾）
+---
+numberless [ˋnʌmbɚlɪs] adj
+無數的；難以計數的
+number-less
+---
+字根（root）
+number（數）
+---
+字尾（suffix）
+-less（沒有…的）
+---
+numeracy [ˋnumərəsɪ] n
+計算能力
+numer-acy
+---
+字根（root）
+numer（數）
+---
+字尾（suffix）
+-acy（名詞字尾）
+---
+numerate adj
+計算能力好的
+numer-ate
+---
+字根（root）
+numer（數）
+---
+字尾（suffix）
+-ate（形容詞字尾）
+---
+numeral [ˋnumərəl] n
+數字；數碼
+numer-al
+---
+字根（root）
+numer（數）
+---
+字尾（suffix）
+-al（名詞字尾）
+---
+complex adj / n
+複合的；複雜的；複雜體；複句
+com-plex
+---
+字首（prefix）
+com-（共同）
+---
+字根（root）
+plex（編織、折疊）
+---
+complicate v
+使複雜；使捲入
+com-plic-ate
+---
+字首（prefix）
+com-（共同）
+---
+字根（root）
+plic（折疊、重疊）
+---
+字尾（suffix）
+-ate（動詞字尾）
+---
+complicated adj
+複雜的；費解的
+com-plic-at-ed
+---
+字首（prefix）
+com-（共同）
+---
+字根（root）
+plic（折疊、重疊）
+---
+字尾（suffix）
+-ated / -ed（形容詞字尾）
+---
+pentagonal adj
+五角的；五邊形的
+penta-gon-al
+---
+字首（prefix）
+penta-（五）
+---
+字根（root）
+gon（角）
+---
+字尾（suffix）
+-al（形容詞字尾）
+---
+the Pentagon n
+五角樓
+penta-gon
+---
+字首（prefix）
+penta-（五）
+---
+字根（root）
+gon（角）
+---
+pentagram n
+五角星形
+penta-gram
+---
+字首（prefix）
+penta-（五）
+---
+字根（root）
+gram（圖形、線條）
+---
+perimeter n
+周長
+peri-meter
+---
+字首（prefix）
+peri-（周圍）
+---
+字根（root）
+meter（測量）
+---
+mathematics n
+數學
+math-emat-ics
+---
+字根（root）
+math / mathe（學習、知識）
+---
+字尾（suffix）
+-ics（學科名稱字尾）
+---
+perpendicular adj / n
+垂直的；垂直線
+per-pend-ic-ul-ar
+---
+字首（prefix）
+per-（完全）
+---
+字根（root）
+pend（懸掛）
+---
+字尾（suffix）
+-icular / -ar（形容詞字尾）
+---
+complication n
+糾紛；複雜；糾葛
+com-plic-at-ion
+---
+字首（prefix）
+com-（共同）
+---
+字根（root）
+plic（折疊、重疊）
+---
+字尾（suffix）
+-ation（名詞字尾）
+---
